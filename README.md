@@ -17,13 +17,15 @@ The app only reads what the car tells its apps. It does not change any setting o
 
 ## Install
 
-You need [Homebrew](https://github.com/aaayd/SPAppstore) on your car's display.
+You need [Homebrew](https://github.com/aaayd/SPAppstore) (spappstore) on your car's display.
 
 1. In Homebrew, open **Repositories** and tap **Add repository**.
 2. Type `MaxTQL/torquelogic-home` and tap **Add**.
 3. On the **Apps** tab, choose **TorqueLogic Home** and tap **Install**.
 
 Do this while parked. To remove the app, open **Installed** in Homebrew and tap **Uninstall**.
+
+If the app only shows a loading circle after the install, hold the button below the display until the screen restarts, wait a minute, then open it again.
 
 Language and clock: **Trip**, then the gear at the top right. The gear and **My photos** are hidden while you drive.
 
