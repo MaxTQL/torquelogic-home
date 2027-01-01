@@ -4,6 +4,10 @@ A home screen app for the centre display of Volvo cars with Sensus (IHU 3.2). It
 
 ![The app: small view, car, trip, photos and settings](images/preview.png)
 
+In an S90, with the owner's own photos (app set to German):
+
+![Four photos of the centre display in a Volvo S90, each showing another photo of the car behind the clock](images/in-the-car.jpg)
+
 - **Car:** doors, windows, sunroof, tailgate, range and fuel use at a glance
 - **Trip:** a map of how far your range takes you, this trip, and the fuel used over the last 20 km
 - **Photos:** a clock on top of your own photos. Scan the QR code in the car and send up to six photos from your phone
