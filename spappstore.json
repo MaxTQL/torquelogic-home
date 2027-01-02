@@ -10,7 +10,7 @@
       "versionCode": 8,
       "summary": "Doors, windows, range, a map of how far you get, your trip, and your own photos sent from your phone. Only reads, never changes anything in the car. English and German.",
       "author": "TorqueLogic",
-      "url": "packages/0x0000009C-0.6.0.zip",
+      "url": "https://github.com/MaxTQL/torquelogic-home/releases/download/v0.6.0/0x0000009C-0.6.0.zip",
       "size": 3285358,
       "sha256": "810671a9ae6a8393a4cd45136038e1e4762007b3bbde6ce7288d46f1a89b1b83",
       "ihu": [
